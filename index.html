@@ -1,1 +1,1936 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shirdi Group Trip Plan 2025 — 50 Pilgrims from Kanhangad</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --saffron: #E87722;
+    --saffron-lt: #FDF0E5;
+    --saffron-dk: #A3500E;
+    --maroon: #7B1C3C;
+    --maroon-lt: #F9EDF2;
+    --green-d: #2D6A2F;
+    --green-lt: #EAF4EA;
+    --blue-d: #1B4F8A;
+    --blue-lt: #E8F0FB;
+    --gold: #C9920A;
+    --gold-lt: #FBF3DC;
+    --text: #1E1208;
+    --muted: #6B5E53;
+    --border: #E0D5CB;
+    --bg: #FDFAF6;
+    --card: #FFFFFF;
+    --radius: 12px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  /* HERO */
+  .hero {
+    background: linear-gradient(135deg, #7B1C3C 0%, #E87722 60%, #C9920A 100%);
+    color: #fff;
+    padding: 48px 40px 40px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: 'ॐ';
+    position: absolute;
+    right: 32px;
+    top: 16px;
+    font-size: 120px;
+    opacity: 0.12;
+    font-family: serif;
+    line-height: 1;
+  }
+  .hero-badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    border: 1px solid rgba(255,255,255,0.35);
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 4px 14px;
+    margin-bottom: 14px;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 8px;
+  }
+  .hero-sub {
+    font-size: 16px;
+    opacity: 0.88;
+    margin-bottom: 24px;
+  }
+  .hero-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .hero-pill {
+    background: rgba(255,255,255,0.18);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px;
+    padding: 6px 16px;
+    font-size: 13px;
+    font-weight: 500;
+  }
+
+  /* NAV TABS */
+  .nav-wrap {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--card);
+    border-bottom: 1px solid var(--border);
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+  .nav-tabs {
+    display: inline-flex;
+    padding: 0 28px;
+  }
+  .tab-btn {
+    background: none;
+    border: none;
+    border-bottom: 3px solid transparent;
+    padding: 14px 18px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13.5px;
+    font-weight: 500;
+    color: var(--muted);
+    cursor: pointer;
+    transition: all .2s;
+    white-space: nowrap;
+  }
+  .tab-btn.active {
+    color: var(--saffron);
+    border-bottom-color: var(--saffron);
+  }
+  .tab-btn:hover { color: var(--saffron-dk); }
+
+  /* CONTENT SECTIONS */
+  .section {
+    display: none;
+    padding: 36px 40px;
+    max-width: 980px;
+    margin: 0 auto;
+  }
+  .section.active { display: block; }
+
+  /* SECTION TITLE */
+  .sec-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    font-weight: 600;
+    color: var(--maroon);
+    margin-bottom: 6px;
+  }
+  .sec-desc {
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 28px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 16px;
+  }
+
+  /* TIMELINE */
+  .timeline { position: relative; padding-left: 28px; }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 9px; top: 0; bottom: 0;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--saffron), var(--maroon));
+  }
+  .tl-item { position: relative; margin-bottom: 28px; }
+  .tl-dot {
+    position: absolute;
+    left: -24px;
+    top: 6px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--saffron);
+    border: 2px solid #fff;
+    box-shadow: 0 0 0 2px var(--saffron);
+  }
+  .tl-dot.alt { background: var(--maroon); box-shadow: 0 0 0 2px var(--maroon); }
+  .tl-dot.green { background: var(--green-d); box-shadow: 0 0 0 2px var(--green-d); }
+  .tl-date {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .8px;
+    text-transform: uppercase;
+    color: var(--saffron);
+    margin-bottom: 3px;
+  }
+  .tl-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: var(--text);
+  }
+  .tl-body {
+    font-size: 14px;
+    color: var(--muted);
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 18px;
+  }
+  .tl-body ul { padding-left: 18px; }
+  .tl-body li { margin-bottom: 4px; }
+  .badge {
+    display: inline-block;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    margin-left: 6px;
+    vertical-align: middle;
+  }
+  .badge-saffron { background: var(--saffron-lt); color: var(--saffron-dk); }
+  .badge-maroon { background: var(--maroon-lt); color: var(--maroon); }
+  .badge-green { background: var(--green-lt); color: var(--green-d); }
+  .badge-blue { background: var(--blue-lt); color: var(--blue-d); }
+  .badge-gold { background: var(--gold-lt); color: var(--gold); }
+
+  /* CARDS GRID */
+  .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-bottom: 28px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px;
+  }
+  .card-icon {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+  .card-title {
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 4px;
+    color: var(--text);
+  }
+  .card-body { font-size: 13px; color: var(--muted); }
+  .card-accent {
+    border-left: 3px solid var(--saffron);
+    padding-left: 14px;
+  }
+
+  /* COST TABLE */
+  .cost-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+  .cost-table th {
+    background: var(--saffron-lt);
+    color: var(--saffron-dk);
+    font-weight: 600;
+    text-align: left;
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  .cost-table td {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text);
+    vertical-align: top;
+  }
+  .cost-table tr:last-child td { border-bottom: none; }
+  .cost-table tr:hover td { background: var(--saffron-lt); }
+  .cost-table .total-row td {
+    font-weight: 600;
+    background: var(--gold-lt);
+    color: var(--gold);
+    font-size: 15px;
+  }
+
+  /* HIGHLIGHT BOX */
+  .highlight {
+    border-radius: var(--radius);
+    padding: 16px 20px;
+    margin-bottom: 20px;
+    font-size: 14px;
+  }
+  .highlight.saffron {
+    background: var(--saffron-lt);
+    border-left: 4px solid var(--saffron);
+    color: var(--saffron-dk);
+  }
+  .highlight.green {
+    background: var(--green-lt);
+    border-left: 4px solid var(--green-d);
+    color: var(--green-d);
+  }
+  .highlight.blue {
+    background: var(--blue-lt);
+    border-left: 4px solid var(--blue-d);
+    color: var(--blue-d);
+  }
+  .highlight.maroon {
+    background: var(--maroon-lt);
+    border-left: 4px solid var(--maroon);
+    color: var(--maroon);
+  }
+  .highlight strong { font-weight: 600; }
+  .highlight ul { padding-left: 18px; margin-top: 6px; }
+  .highlight li { margin-bottom: 3px; }
+
+  /* HOTEL CARDS */
+  .hotel-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    margin-bottom: 16px;
+    overflow: hidden;
+  }
+  .hotel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 16px 20px;
+    background: var(--saffron-lt);
+    border-bottom: 1px solid var(--border);
+  }
+  .hotel-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--maroon);
+  }
+  .hotel-stars { color: var(--gold); font-size: 14px; }
+  .hotel-price {
+    text-align: right;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .hotel-price strong {
+    display: block;
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--saffron-dk);
+  }
+  .hotel-body { padding: 14px 20px; }
+  .hotel-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .htag {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 11px;
+    padding: 2px 8px;
+    color: var(--muted);
+  }
+
+  /* CHECKLIST */
+  .checklist { list-style: none; }
+  .checklist li {
+    padding: 9px 0;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 14px;
+    color: var(--text);
+  }
+  .checklist li:last-child { border-bottom: none; }
+  .check-icon {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--green-lt);
+    color: var(--green-d);
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .check-icon.warn {
+    background: var(--saffron-lt);
+    color: var(--saffron-dk);
+  }
+
+  /* ALERT */
+  .alert {
+    background: var(--maroon-lt);
+    border: 1px solid #e0b5c8;
+    border-radius: var(--radius);
+    padding: 14px 18px;
+    font-size: 14px;
+    color: var(--maroon);
+    margin-bottom: 16px;
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+  }
+  .alert-icon { font-size: 18px; flex-shrink: 0; }
+
+  /* STEP LIST */
+  .steps { counter-reset: step; }
+  .step-item {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 20px;
+    align-items: flex-start;
+  }
+  .step-num {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--maroon);
+    color: #fff;
+    font-weight: 600;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .step-content { flex: 1; }
+  .step-title {
+    font-weight: 600;
+    font-size: 15px;
+    margin-bottom: 4px;
+    color: var(--text);
+  }
+  .step-body { font-size: 14px; color: var(--muted); }
+
+  /* TRAIN INFO BOX */
+  .train-box {
+    background: var(--blue-lt);
+    border: 1px solid #b5cdf0;
+    border-radius: var(--radius);
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+  .train-route {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+  .train-stop { text-align: center; }
+  .train-stop .time {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--maroon);
+  }
+  .train-stop .station {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--blue-d);
+    text-transform: uppercase;
+    letter-spacing: .5px;
+  }
+  .train-line {
+    flex: 1;
+    position: relative;
+    height: 2px;
+    background: var(--blue-d);
+    opacity: .4;
+  }
+  .train-line::after {
+    content: '▶';
+    position: absolute;
+    right: -5px;
+    top: -9px;
+    font-size: 12px;
+    color: var(--blue-d);
+    opacity: 1;
+  }
+  .train-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .t-meta-item {
+    background: rgba(255,255,255,0.7);
+    border: 1px solid #b5cdf0;
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-size: 12.5px;
+    color: var(--blue-d);
+  }
+  .t-meta-item strong { font-weight: 600; }
+
+  /* FARE TABLE */
+  .fare-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+  .fare-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px;
+    text-align: center;
+  }
+  .fare-card.recommended {
+    border: 2px solid var(--saffron);
+    background: var(--saffron-lt);
+  }
+  .fare-class {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 4px;
+  }
+  .fare-amount {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--maroon);
+    margin-bottom: 2px;
+  }
+  .fare-sub { font-size: 12px; color: var(--muted); }
+  .fare-total {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--saffron-dk);
+    margin-top: 6px;
+  }
+
+  /* PACKING LIST */
+  .pack-section { margin-bottom: 24px; }
+  .pack-title {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--maroon);
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .pack-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+    gap: 8px;
+  }
+  .pack-item {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 13px;
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .pack-item .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--saffron);
+    flex-shrink: 0;
+  }
+  .pack-item .dot.green { background: var(--green-d); }
+  .pack-item .dot.maroon { background: var(--maroon); }
+  .pack-item .dot.blue { background: var(--blue-d); }
+
+  /* FOOTER */
+  .footer {
+    background: var(--maroon);
+    color: rgba(255,255,255,0.75);
+    text-align: center;
+    padding: 20px 40px;
+    font-size: 13px;
+    margin-top: 40px;
+  }
+  .footer strong { color: #fff; }
+
+  @media (max-width: 600px) {
+    .hero { padding: 32px 20px 28px; }
+    .hero h1 { font-size: 28px; }
+    .section { padding: 24px 20px; }
+    .fare-grid { grid-template-columns: 1fr; }
+    .train-route { flex-direction: column; gap: 4px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-badge">Group Pilgrimage Plan · 50 Devotees</div>
+  <h1>Kanhangad → Shirdi<br>Sai Baba Yatra 2025</h1>
+  <p class="hero-sub">Aug 14 – Aug 18 · Train via Manmad · Complete Group Travel Guide</p>
+  <div class="hero-pills">
+    <span class="hero-pill">🚂 Train 12617 (Mangala Lakshadweep)</span>
+    <span class="hero-pill">📅 Depart Aug 14 · Return Aug 18</span>
+    <span class="hero-pill">👥 50 Pilgrims</span>
+    <span class="hero-pill">📍 KZE → MMR → Shirdi</span>
+  </div>
+</div>
+
+<!-- TABS -->
+<div class="nav-wrap">
+  <div class="nav-tabs">
+    <button class="tab-btn active" onclick="showTab('itinerary',this)">📅 Itinerary</button>
+    <button class="tab-btn" onclick="showTab('train',this)">🚂 Train Plan</button>
+    <button class="tab-btn" onclick="showTab('flights',this)">✈️ Air Travel</button>
+    <button class="tab-btn" onclick="showTab('hotels',this)">🏨 Stay Options</button>
+    <button class="tab-btn" onclick="showTab('costs',this)">💰 Cost Breakup</button>
+    <button class="tab-btn" onclick="showTab('shirdi',this)">🛕 Shirdi Itinerary</button>
+    <button class="tab-btn" onclick="showTab('packing',this)">🧳 Packing & Prep</button>
+    <button class="tab-btn" onclick="showTab('booking',this)">📋 Booking Guide</button>
+    <button class="tab-btn" onclick="showTab('registration',this)">📝 Registration</button>
+  </div>
+</div>
+
+<!-- ===== ITINERARY ===== -->
+<div id="sec-itinerary" class="section active">
+  <p class="sec-title">Complete Day-by-Day Itinerary</p>
+  <p class="sec-desc">5-night/6-day journey for 50 pilgrims — Kanhangad to Shirdi via Manmad and back</p>
+
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-date">Day 1 — Thursday, Aug 14</div>
+      <div class="tl-title">Departure from Kanhangad <span class="badge badge-saffron">KZE Station</span></div>
+      <div class="tl-body">
+        <ul>
+          <li><strong>By 18:30:</strong> All 50 members assemble at Kanhangad (KZE) Railway Station — bring packed dinner</li>
+          <li><strong>19:50:</strong> Board Train 12617 — Mangala Lakshadweep SF Express at Platform (verify day of travel)</li>
+          <li>Settle in coaches — SL/3AC/2AC as booked. Keep bedrolls ready for overnight journey</li>
+          <li><strong>Night:</strong> Train passes through Kasaragod, Mangaluru Junction, Udupi, Karwar, Madgaon (Goa)</li>
+          <li>Night meals on train via pantry car or carry packed food (train has e-catering service)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot alt"></div>
+      <div class="tl-date">Day 2 — Friday, Aug 15</div>
+      <div class="tl-title">Train Journey + Arrival at Manmad → Shirdi <span class="badge badge-maroon">Travel Day</span></div>
+      <div class="tl-body">
+        <ul>
+          <li><strong>Morning:</strong> Train runs along scenic Konkan coast — Ratnagiri, Panvel, Igatpuri by noon</li>
+          <li><strong>~12:00–14:00:</strong> Train crosses Nashik Road</li>
+          <li><strong>17:33 (approx):</strong> Arrive <strong>Manmad Junction (MMR)</strong> — alight here</li>
+          <li><strong>17:45–18:30:</strong> Arrange 2 mini-buses / tempo travellers (pre-booked) from Manmad to Shirdi</li>
+          <li><strong>~18:45:</strong> Reach Shirdi (56 km, ~1 hr by road)</li>
+          <li><strong>19:00:</strong> Hotel check-in, freshen up, light dinner</li>
+          <li><strong>20:30:</strong> Optional evening aarti at Sai Baba Samadhi Mandir (Shej Aarti at 10:30 PM)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-date">Day 3 — Saturday, Aug 16</div>
+      <div class="tl-title">Full Day Shirdi Darshan <span class="badge badge-green">Main Day</span></div>
+      <div class="tl-body">
+        <ul>
+          <li><strong>04:30:</strong> Wake up. Freshen up for Kakad Aarti (first prayer of day)</li>
+          <li><strong>05:00:</strong> Kakad Aarti at Samadhi Mandir — the most serene experience</li>
+          <li><strong>06:30–07:30:</strong> Breakfast at hotel or local restaurants (Sabudana Khichdi, Poha, Upma)</li>
+          <li><strong>08:00–11:00:</strong> Sai Baba Samadhi Mandir Darshan (main queue — arrive early for online pass)</li>
+          <li><strong>11:00–12:00:</strong> Visit Dwarkamai Masjid — where Sai Baba lived for years</li>
+          <li><strong>12:00–13:30:</strong> Lunch + rest at hotel</li>
+          <li><strong>14:00–15:30:</strong> Chavadi, Gurusthan, Lendi Baug (garden) — visit in sequence</li>
+          <li><strong>15:30–17:00:</strong> Sai Heritage Village (15 min drive) — 3D light show at ₹350/person</li>
+          <li><strong>17:00–18:00:</strong> Shopping at Shirdi market — Sai idols, prasad, souvenirs</li>
+          <li><strong>12:00 Noon:</strong> Dhoop Aarti; <strong>20:00:</strong> Dhoop Aarti evening</li>
+          <li><strong>22:30:</strong> Shej Aarti (final prayer) — all group members attend</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-date">Day 4 — Sunday, Aug 17</div>
+      <div class="tl-title">Second Darshan + Optional Excursion</div>
+      <div class="tl-body">
+        <ul>
+          <li><strong>05:00:</strong> Morning aarti at temple</li>
+          <li><strong>Note:</strong> Independence Day (Aug 15) falls on Day 2 (travel/arrival day). On Aug 16–17, enjoy Shirdi at a slightly quieter pace post-Independence Day weekend.</li>
+          <li><strong>09:00–12:00:</strong> Second darshan at Samadhi Mandir (queue usually shorter mid-morning)</li>
+          <li><strong>12:30:</strong> Lunch break</li>
+          <li><strong>14:00–16:00 (Optional A):</strong> Shani Shingnapur Temple (75 km away, ~1.5 hr each way) — Lord Shani shrine</li>
+          <li><strong>14:00–16:00 (Optional B):</strong> Nashik visit (45 min) — Panchavati, Trimbakeshwar Jyotirlinga (₹80–100/person entry)</li>
+          <li><strong>17:00:</strong> Back to hotel, rest</li>
+          <li><strong>18:00–20:00:</strong> Evening prayer, souvenirs, packing</li>
+          <li><strong>21:00:</strong> Group dinner — farewell to Shirdi</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot alt"></div>
+      <div class="tl-date">Day 5 — Monday, Aug 18</div>
+      <div class="tl-title">Return Journey — Shirdi → Manmad → Board Train <span class="badge badge-maroon">Return Day</span></div>
+      <div class="tl-body">
+        <ul>
+          <li><strong>05:00:</strong> Last morning aarti + darshan at Shirdi temple</li>
+          <li><strong>07:00:</strong> Hotel checkout after breakfast</li>
+          <li><strong>08:00–09:00:</strong> Travel Shirdi → Manmad by pre-booked mini-buses</li>
+          <li><strong>09:00–24:00:</strong> Wait at Manmad (explore local market, rest in waiting room)</li>
+          <li>⚠️ <strong>Alternative:</strong> Some members may prefer an afternoon bus Shirdi → Pune → Mangalore (overnight)</li>
+          <li><strong>01:05 AM (Aug 19 early morning):</strong> Board Train 12618 — Mangala Lakshadweep (NZM→ERS) from Manmad</li>
+          <li>Or book a different southbound train from Manmad closer to evening on Aug 16 if available</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot green"></div>
+      <div class="tl-date">Day 6 — Tuesday, Aug 19</div>
+      <div class="tl-title">Arrival Back at Kanhangad <span class="badge badge-green">Home</span></div>
+      <div class="tl-body">
+        <ul>
+          <li><strong>Train 12618</strong> (boarding at 01:05 from Manmad) arrives KZE approximately <strong>21–23 hours later</strong></li>
+          <li>Expected arrival at Kanhangad/KZE: <strong>Evening/Night of Aug 19</strong></li>
+          <li>Arrange local pickups / autos / cabs from KZE station</li>
+          <li>Trip concludes — total journey ~6 days including travel</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="highlight green">
+    <strong>🙏 Darshan Tip:</strong> Book Sai Baba Darshan passes online at <strong>sai.org.in</strong> before the trip. Free online passes give priority queue and reduce waiting from 4–6 hours to 30–60 mins. Mandatory for group of 50!
+  </div>
+</div>
+
+<!-- ===== TRAIN PLAN ===== -->
+<div id="sec-train" class="section">
+  <p class="sec-title">Train Travel Plan</p>
+  <p class="sec-desc">Primary travel mode — Train 12617 / 12618 Mangala Lakshadweep SF Express</p>
+
+  <div class="train-box">
+    <div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--blue-d);margin-bottom:10px;">ONWARD JOURNEY — AUG 12</div>
+    <div class="train-route">
+      <div class="train-stop">
+        <div class="time">19:50</div>
+        <div class="station">Kanhangad (KZE)</div>
+      </div>
+      <div class="train-line"></div>
+      <div class="train-stop">
+        <div class="time">17:33</div>
+        <div class="station">Manmad Jn (MMR)</div>
+      </div>
+    </div>
+    <div class="train-meta">
+      <div class="t-meta-item"><strong>Train:</strong> 12617 Mangala Lakshadweep SF Express</div>
+      <div class="t-meta-item"><strong>Duration:</strong> ~21 hrs 43 mins</div>
+      <div class="t-meta-item"><strong>Distance:</strong> ~884 km</div>
+      <div class="t-meta-item"><strong>Runs:</strong> Daily</div>
+      <div class="t-meta-item"><strong>Type:</strong> Superfast · LHB Coaches</div>
+      <div class="t-meta-item"><strong>Arrives Manmad:</strong> Aug 15, 17:33</div>
+    </div>
+  </div>
+
+  <div class="train-box">
+    <div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--blue-d);margin-bottom:10px;">RETURN JOURNEY — AUG 16–17</div>
+    <div class="train-route">
+      <div class="train-stop">
+        <div class="time">01:05</div>
+        <div class="station">Manmad Jn (MMR)</div>
+      </div>
+      <div class="train-line"></div>
+      <div class="train-stop">
+        <div class="time">~22:00</div>
+        <div class="station">Kanhangad (KZE)</div>
+      </div>
+    </div>
+    <div class="train-meta">
+      <div class="t-meta-item"><strong>Train:</strong> 12618 Mangala Lakshadweep SF Express</div>
+      <div class="t-meta-item"><strong>Duration:</strong> ~22 hrs</div>
+      <div class="t-meta-item"><strong>Departs:</strong> Aug 19 at 01:05 AM</div>
+      <div class="t-meta-item"><strong>Arrives KZE:</strong> ~Aug 19 evening/night</div>
+      <div class="t-meta-item"><strong>Alternative:</strong> Sainagar Shirdi Express or KSRTC bus</div>
+    </div>
+  </div>
+
+  <p class="sec-title" style="font-size:19px;margin-bottom:12px;">Fare Options per Person (KZE → MMR)</p>
+  <div class="fare-grid">
+    <div class="fare-card">
+      <div class="fare-class">Sleeper (SL)</div>
+      <div class="fare-amount">₹460</div>
+      <div class="fare-sub">Per person (approx.)</div>
+      <div class="fare-total">50 persons = ₹23,000 (one way)</div>
+    </div>
+    <div class="fare-card recommended">
+      <div style="background:var(--saffron);color:#fff;font-size:10px;font-weight:700;letter-spacing:.8px;padding:2px 8px;border-radius:4px;display:inline-block;margin-bottom:6px;">RECOMMENDED</div>
+      <div class="fare-class">3rd AC (3A)</div>
+      <div class="fare-amount">₹1,200</div>
+      <div class="fare-sub">Per person (approx.)</div>
+      <div class="fare-total">50 persons = ₹60,000 (one way)</div>
+    </div>
+    <div class="fare-card">
+      <div class="fare-class">2nd AC (2A)</div>
+      <div class="fare-amount">₹1,850</div>
+      <div class="fare-sub">Per person (approx.)</div>
+      <div class="fare-total">50 persons = ₹92,500 (one way)</div>
+    </div>
+  </div>
+
+  <div class="highlight saffron">
+    <strong>⚠️ Important Note on Fares:</strong> The fares shown are approximate based on current data for the 884 km KZE–MMR stretch. Actual fares on IRCTC may vary. Tatkal booking costs 30–50% more. Verify exact fares on irctc.co.in at the time of booking.
+  </div>
+
+  <p class="sec-title" style="font-size:18px;margin:20px 0 12px;">Key Stops Along Route</p>
+  <div class="cards-grid">
+    <div class="card card-accent">
+      <div class="card-title">Kasaragod → Mangaluru</div>
+      <div class="card-body">First major stops. Scenic coastal KOnkan route begins.</div>
+    </div>
+    <div class="card card-accent">
+      <div class="card-title">Madgaon (Goa)</div>
+      <div class="card-body">10-min halt — longest stop. Buy water/snacks at platform at ~3 AM.</div>
+    </div>
+    <div class="card card-accent">
+      <div class="card-title">Ratnagiri → Panvel</div>
+      <div class="card-body">Scenic Western Ghats coast, tunnels, and waterfalls (monsoon)</div>
+    </div>
+    <div class="card card-accent">
+      <div class="card-title">Nashik Road</div>
+      <div class="card-body">~3 hrs before Manmad. Start preparing to alight.</div>
+    </div>
+  </div>
+
+  <div class="highlight blue">
+    <strong>Group Booking on IRCTC:</strong> For 50 people, use <strong>IRCTC Group Booking Portal</strong> (groups.irctc.co.in). Groups of 10+ qualify. One coordinator books all tickets. Seats are allotted in the same coach. Requires 60 days advance booking. A Group Travel Agent can handle this end-to-end.
+  </div>
+</div>
+
+<!-- ===== FLIGHTS ===== -->
+<div id="sec-flights" class="section">
+  <p class="sec-title">Air Travel Option</p>
+  <p class="sec-desc">For members preferring to fly — Mangalore (IXE) to Mumbai (BOM), then road to Shirdi</p>
+
+  <div class="highlight maroon">
+    <strong>Who Should Use This Option:</strong> Elderly members, those with time constraints, or members who cannot handle a 22-hour train journey. This route is also useful for those joining the group mid-trip or leaving early.
+  </div>
+
+  <div class="train-box" style="background:var(--saffron-lt);border-color:#f0c090;">
+    <div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--saffron-dk);margin-bottom:10px;">FLIGHT ROUTE — MANGALORE TO SHIRDI</div>
+    <div class="train-route">
+      <div class="train-stop">
+        <div class="time" style="color:var(--saffron-dk);">IXE</div>
+        <div class="station">Mangalore Airport</div>
+      </div>
+      <div class="train-line" style="background:var(--saffron-dk);"></div>
+      <div class="train-stop">
+        <div class="time" style="color:var(--saffron-dk);">BOM</div>
+        <div class="station">Mumbai Airport</div>
+      </div>
+      <div class="train-line" style="background:var(--saffron-dk);"></div>
+      <div class="train-stop">
+        <div class="time" style="color:var(--saffron-dk);">SAI</div>
+        <div class="station">Shirdi (by road)</div>
+      </div>
+    </div>
+    <div class="train-meta">
+      <div class="t-meta-item" style="border-color:#f0c090;"><strong>Flight Time:</strong> ~1.5 hrs (IXE–BOM)</div>
+      <div class="t-meta-item" style="border-color:#f0c090;"><strong>Airlines:</strong> IndiGo, Air India, Akasa Air</div>
+      <div class="t-meta-item" style="border-color:#f0c090;"><strong>Mumbai → Shirdi:</strong> ~240 km · 5–6 hrs by road</div>
+      <div class="t-meta-item" style="border-color:#f0c090;"><strong>Road Option:</strong> Bus (MSRTC/Neeta) or taxi</div>
+    </div>
+  </div>
+
+  <p style="font-weight:600;margin-bottom:14px;font-size:15px;">Flight Fare Estimates (per person, one way)</p>
+  <table class="cost-table">
+    <thead>
+      <tr>
+        <th>Airline</th>
+        <th>Fare (₹)</th>
+        <th>Duration</th>
+        <th>Notes</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>IndiGo</strong></td>
+        <td>₹5,200 – ₹7,000</td>
+        <td>~1.5 hrs</td>
+        <td>Most flights, budget carrier</td>
+      </tr>
+      <tr>
+        <td><strong>Air India Express</strong></td>
+        <td>₹5,500 – ₹8,000</td>
+        <td>~1.5 hrs</td>
+        <td>Check-in baggage included</td>
+      </tr>
+      <tr>
+        <td><strong>Akasa Air</strong></td>
+        <td>₹5,000 – ₹7,500</td>
+        <td>~1.5 hrs</td>
+        <td>Growing carrier, competitive fares</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p style="font-weight:600;margin-bottom:14px;font-size:15px;">Mumbai to Shirdi Options (after landing)</p>
+  <div class="cards-grid">
+    <div class="card">
+      <div class="card-title">🚌 MSRTC / Neeta Bus</div>
+      <div class="card-body">Mumbai Central Bus Stand to Shirdi. Duration: 5–6 hrs. Fare: ₹450–650/person. Frequent departures.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">🚕 Taxi / Cab</div>
+      <div class="card-body">Airport to Shirdi ~₹3,500–4,500 per cab (up to 4 passengers). For group: hire 13+ cabs or a mini-bus.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">🚂 Train via Nashik</div>
+      <div class="card-body">Mumbai CST → Nashik Road, then bus to Shirdi (~45 km). Multiple daily trains.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">✈️ Direct to Shirdi Airport (SAG)</div>
+      <div class="card-body">Check if IXE–SAG flights available (may have connecting flights via HYD/BLR). Limited connectivity.</div>
+    </div>
+  </div>
+
+  <div class="highlight green">
+    <strong>💡 Best Strategy for Air Travelers:</strong> Book IXE → BOM morning flight (6–8 AM). Reach Mumbai by 8–9:30 AM. Take pre-booked Shirdi cab or bus from Mumbai. Reach Shirdi by 2–3 PM. Join the train group by evening of Aug 15.
+  </div>
+
+  <p style="font-weight:600;margin-bottom:14px;font-size:15px;">Return: Shirdi → Mumbai → Mangalore</p>
+  <div class="highlight blue">
+    <ul>
+      <li>Book return flight: BOM → IXE (Mangalore) for Aug 18/19</li>
+      <li>Shirdi to Mumbai by cab/bus (book in advance, takes 5–6 hrs)</li>
+      <li>Leave Shirdi by 6 AM to catch afternoon/evening flight from Mumbai</li>
+      <li>Return flight fares similar: ₹4,500–7,000 per person</li>
+      <li>Airport: Mangalore International Airport (IXE), 13 km from city center</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===== HOTELS ===== -->
+<div id="sec-hotels" class="section">
+  <p class="sec-title">Accommodation in Shirdi</p>
+  <p class="sec-desc">Curated stay options for 50 pilgrims across 3 nights (Aug 15–18) — all near Sai Baba Temple</p>
+
+  <div class="highlight saffron">
+    <strong>Rooms Required:</strong> 50 people → minimum 25 double-occupancy rooms (or mix of double + triple). Always call and negotiate group discounts directly — expect 15–25% off for group bookings of 25+ rooms.
+  </div>
+
+  <div class="hotel-card">
+    <div class="hotel-header">
+      <div>
+        <div class="hotel-name">🏨 Budget Category Hotels</div>
+        <div style="font-size:13px;color:var(--muted);margin-top:3px;">Examples: Sai Balaji Residency, Hotel Kalpadeep, Hotel Disha Palace, OYO Sai properties</div>
+      </div>
+      <div class="hotel-price">
+        <strong>₹700–1,200</strong>
+        per room / night
+      </div>
+    </div>
+    <div class="hotel-body">
+      <p style="font-size:14px;color:var(--muted);">Basic but clean rooms within 10–15 min walk of Sai Baba Temple. AC and non-AC options. Common vegetarian restaurant on premises.</p>
+      <div class="hotel-tags">
+        <span class="htag">Non-AC / AC</span>
+        <span class="htag">Pure Veg Restaurant</span>
+        <span class="htag">Free Parking</span>
+        <span class="htag">5–15 min to Temple</span>
+        <span class="htag">Wi-Fi</span>
+      </div>
+      <div style="margin-top:12px;font-size:13px;color:var(--text);">
+        <strong>Cost for 25 rooms × 3 nights:</strong> ₹52,500 – ₹90,000 total<br>
+        <strong>Per person share:</strong> ₹1,050 – ₹1,800 (for 3 nights, 2 sharing)
+      </div>
+    </div>
+  </div>
+
+  <div class="hotel-card">
+    <div class="hotel-header">
+      <div>
+        <div class="hotel-name">🏨 Mid-Range Hotels</div>
+        <div style="font-size:13px;color:var(--muted);margin-top:3px;">Examples: Hotel Sai Kamal, Renest Shraddha Inn, Hotel D Grand, Hotel Royal Retreat</div>
+      </div>
+      <div class="hotel-price">
+        <strong>₹1,500–2,500</strong>
+        per room / night
+      </div>
+    </div>
+    <div class="hotel-body">
+      <p style="font-size:14px;color:var(--muted);">Comfortable rooms with AC, daily housekeeping, in-house restaurant. Located 3–8 min walk from the temple. Preferred for mixed groups including seniors.</p>
+      <div class="hotel-tags">
+        <span class="htag">AC Rooms</span>
+        <span class="htag">Hot Water 24/7</span>
+        <span class="htag">In-House Restaurant</span>
+        <span class="htag">3–8 min to Temple</span>
+        <span class="htag">Group Dining Hall</span>
+        <span class="htag">Travel Desk</span>
+      </div>
+      <div style="margin-top:12px;font-size:13px;color:var(--text);">
+        <strong>Cost for 25 rooms × 3 nights:</strong> ₹1,12,500 – ₹1,87,500 total<br>
+        <strong>Per person share:</strong> ₹2,250 – ₹3,750 (for 3 nights, 2 sharing)
+      </div>
+    </div>
+  </div>
+
+  <div class="hotel-card">
+    <div class="hotel-header">
+      <div>
+        <div class="hotel-name">🏨 Premium / 4-Star</div>
+        <div style="font-size:13px;color:var(--muted);margin-top:3px;">St. Laurn Spiritual Resort, Sun-n-Sand Shirdi, Temple Tree Hotel (Radisson)</div>
+      </div>
+      <div class="hotel-price">
+        <strong>₹3,500–6,000</strong>
+        per room / night
+      </div>
+    </div>
+    <div class="hotel-body">
+      <p style="font-size:14px;color:var(--muted);">Luxury resort-style experience with pool, spa, multiple restaurants, large conference/banquet hall for group gatherings. Shuttle to temple.</p>
+      <div class="hotel-tags">
+        <span class="htag">Pool & Spa</span>
+        <span class="htag">Buffet Breakfast</span>
+        <span class="htag">Banquet Hall</span>
+        <span class="htag">Temple Shuttle</span>
+        <span class="htag">Business Center</span>
+      </div>
+      <div style="margin-top:12px;font-size:13px;color:var(--text);">
+        <strong>Cost for 25 rooms × 3 nights:</strong> ₹2,62,500 – ₹4,50,000 total<br>
+        <strong>Per person share:</strong> ₹5,250 – ₹9,000 (for 3 nights, 2 sharing)
+      </div>
+    </div>
+  </div>
+
+  <div class="highlight green">
+    <strong>📋 Shirdi Sansthaan Dharamshala:</strong> The Shirdi Sai Baba Sansthan Trust operates its own dharamshala (pilgrim lodging) at very affordable rates (₹150–600/room). Apply at <strong>sai.org.in</strong> well in advance. Limited availability — book 45–60 days before travel.
+  </div>
+
+  <div class="hotel-card" style="border-left:3px solid var(--saffron);">
+    <div class="hotel-header">
+      <div>
+        <div class="hotel-name">📍 Manmad (Night of Aug 18 if returning)</div>
+        <div style="font-size:13px;color:var(--muted);margin-top:3px;">Hotels near Manmad station for the waiting period before 01:05 AM train</div>
+      </div>
+      <div class="hotel-price">
+        <strong>₹600–1,200</strong>
+        per room / night
+      </div>
+    </div>
+    <div class="hotel-body">
+      <p style="font-size:14px;color:var(--muted);">Options: Hotel Parijat, Hotel Ajanta, Hotel Nakshatra near Manmad station. Book for rest/day use if train is at 01:05 AM. Alternatively, use railway retiring rooms.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ===== COSTS ===== -->
+<div id="sec-costs" class="section">
+  <p class="sec-title">Complete Cost Breakup</p>
+  <p class="sec-desc">Estimated costs per person and total group (50 persons) across all budget tiers</p>
+
+  <p style="font-weight:600;font-size:15px;margin-bottom:14px;color:var(--maroon);">Option A: Budget Travel (Sleeper Class + Budget Hotel)</p>
+  <table class="cost-table">
+    <thead>
+      <tr><th>Item</th><th>Per Person</th><th>Group Total (50)</th><th>Notes</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Train KZE→MMR (Sleeper) Onward</td><td>₹460</td><td>₹23,000</td><td>12617, approx</td></tr>
+      <tr><td>Train MMR→KZE (Sleeper) Return</td><td>₹460</td><td>₹23,000</td><td>12618</td></tr>
+      <tr><td>Local Transport (Manmad↔Shirdi ×2)</td><td>₹250</td><td>₹12,500</td><td>Mini-bus hire, 2 trips</td></tr>
+      <tr><td>Hotel (3 nights, budget, 2-sharing)</td><td>₹1,500</td><td>₹75,000</td><td>₹1,000/room/night</td></tr>
+      <tr><td>Food (4 days @ ₹300/day)</td><td>₹1,200</td><td>₹60,000</td><td>Veg meals, prasad</td></tr>
+      <tr><td>Temple darshan, Sai Heritage</td><td>₹600</td><td>₹30,000</td><td>Passes + attractions</td></tr>
+      <tr><td>Manmad hotel / waiting (1 night)</td><td>₹400</td><td>₹20,000</td><td>Before return train</td></tr>
+      <tr><td>Miscellaneous / Shopping</td><td>₹1,000</td><td>₹50,000</td><td>Souvenirs, prasad</td></tr>
+      <tr class="total-row"><td><strong>TOTAL</strong></td><td><strong>₹5,870</strong></td><td><strong>₹2,93,500</strong></td><td>Budget Option A</td></tr>
+    </tbody>
+  </table>
+
+  <p style="font-weight:600;font-size:15px;margin-bottom:14px;color:var(--maroon);">Option B: Comfortable Travel (3AC + Mid-Range Hotel)</p>
+  <table class="cost-table">
+    <thead>
+      <tr><th>Item</th><th>Per Person</th><th>Group Total (50)</th><th>Notes</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Train KZE→MMR (3AC) Onward</td><td>₹1,200</td><td>₹60,000</td><td>12617 3A class</td></tr>
+      <tr><td>Train MMR→KZE (3AC) Return</td><td>₹1,200</td><td>₹60,000</td><td>12618 3A class</td></tr>
+      <tr><td>Local Transport (Manmad↔Shirdi ×2)</td><td>₹300</td><td>₹15,000</td><td>Tempo traveller</td></tr>
+      <tr><td>Hotel (3 nights, mid-range, 2-sharing)</td><td>₹3,000</td><td>₹1,50,000</td><td>₹2,000/room/night</td></tr>
+      <tr><td>Food (4 days @ ₹400/day)</td><td>₹1,600</td><td>₹80,000</td><td>Hotel meals</td></tr>
+      <tr><td>Temple darshan, Sai Heritage, Nashik</td><td>₹1,000</td><td>₹50,000</td><td>Includes Trimbakeshwar</td></tr>
+      <tr><td>Manmad hotel / waiting</td><td>₹500</td><td>₹25,000</td><td></td></tr>
+      <tr><td>Miscellaneous / Shopping</td><td>₹1,500</td><td>₹75,000</td><td></td></tr>
+      <tr class="total-row"><td><strong>TOTAL</strong></td><td><strong>₹10,300</strong></td><td><strong>₹5,15,000</strong></td><td>Comfortable Option B</td></tr>
+    </tbody>
+  </table>
+
+  <p style="font-weight:600;font-size:15px;margin-bottom:14px;color:var(--maroon);">Option C: Air Travel (Mangalore → Mumbai → Shirdi)</p>
+  <table class="cost-table">
+    <thead>
+      <tr><th>Item</th><th>Per Person</th><th>Notes</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Flight IXE→BOM (onward)</td><td>₹5,500–7,000</td><td>IndiGo / Air India</td></tr>
+      <tr><td>Mumbai → Shirdi cab/bus</td><td>₹500–800</td><td>MSRTC bus or shared cab</td></tr>
+      <tr><td>Hotel (3 nights mid-range)</td><td>₹3,000</td><td>Same as Option B</td></tr>
+      <tr><td>Food + darshan + misc</td><td>₹4,000</td><td></td></tr>
+      <tr><td>Shirdi → Mumbai → IXE return flight</td><td>₹5,000–7,000</td><td></td></tr>
+      <tr class="total-row"><td><strong>Total per person</strong></td><td><strong>₹18,000–22,000</strong></td><td>Premium air option</td></tr>
+    </tbody>
+  </table>
+
+  <div class="highlight green">
+    <strong>💡 Group Savings Tips:</strong>
+    <ul>
+      <li>Book hotels directly and negotiate group discount (15–25% off for 25+ rooms)</li>
+      <li>Hire mini-buses (Tata Winger/Force Traveller) from Manmad to Shirdi — ₹4,000–5,000 per vehicle (15 seats), need 4 vehicles for 50 people</li>
+      <li>Arrange pre-paid group meal packages at Shirdi restaurants — save 20–30% vs individual billing</li>
+      <li>Sai Baba Temple prasad/food (Annadan) is FREE — no cost for devotee meals at temple itself</li>
+      <li>Total savings achievable: ₹500–1,500 per person with proper group negotiation</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===== SHIRDI ITINERARY ===== -->
+<div id="sec-shirdi" class="section">
+  <p class="sec-title">Shirdi Local Itinerary</p>
+  <p class="sec-desc">Detailed guide to all sacred sites and attractions in and around Shirdi</p>
+
+  <div class="cards-grid">
+    <div class="card" style="border-top:3px solid var(--maroon);">
+      <div class="card-title">🛕 Sai Baba Samadhi Mandir</div>
+      <div class="card-body">The main shrine housing Sai Baba's marble samadhi. Must-visit. White marble structure built by Nagpur millionaire Gopalrao Buti. <strong>Entry: Free</strong> (online pass for priority queue highly recommended)</div>
+    </div>
+    <div class="card" style="border-top:3px solid var(--saffron);">
+      <div class="card-title">🕌 Dwarkamai Masjid</div>
+      <div class="card-body">The mosque where Sai Baba spent most of his life. Sacred dhuni (eternal fire) burns here. Home to Sai Baba's stone and palanquin. <strong>Open: All day. Entry: Free</strong></div>
+    </div>
+    <div class="card" style="border-top:3px solid var(--green-d);">
+      <div class="card-title">🌿 Lendi Baug Garden</div>
+      <div class="card-body">Sacred garden where Sai Baba tended to plants. Neem tree planted by Baba still stands. Deepgriha lamp well. Peaceful walk. <strong>Entry: ₹20</strong></div>
+    </div>
+    <div class="card" style="border-top:3px solid var(--blue-d);">
+      <div class="card-title">🏠 Chavadi</div>
+      <div class="card-body">Alternate resting place of Sai Baba — He slept here on alternate nights. Palanquin procession still re-enacted every Thursday. <strong>Entry: Free</strong></div>
+    </div>
+    <div class="card" style="border-top:3px solid var(--gold);">
+      <div class="card-title">🌳 Gurusthan</div>
+      <div class="card-body">Spot under a neem tree where young Sai Baba sat in meditation. A small shrine marks the spot. <strong>Entry: Free</strong></div>
+    </div>
+    <div class="card" style="border-top:3px solid var(--maroon);">
+      <div class="card-title">🏛️ Sai Heritage Village</div>
+      <div class="card-body">3D sound & light show depicting Sai Baba's life journey. Recreated village setting. Book in advance. <strong>Entry: ₹350/person. Duration: 1.5 hrs</strong></div>
+    </div>
+  </div>
+
+  <p style="font-weight:600;font-size:15px;margin:20px 0 12px;color:var(--maroon);">Daily Aarti Schedule — Sai Baba Temple</p>
+  <table class="cost-table">
+    <thead>
+      <tr><th>Aarti</th><th>Time</th><th>Significance</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>🌅 Kakad Aarti</td><td>5:00 AM</td><td>Morning wake-up prayer — most serene, less crowd</td></tr>
+      <tr><td>☀️ Madhyan Aarti</td><td>12:00 Noon</td><td>Midday prayer — includes procession</td></tr>
+      <tr><td>🌆 Dhoop Aarti</td><td>6:00 PM (approx.)</td><td>Evening prayer, incense ceremony</td></tr>
+      <tr><td>🌙 Shej Aarti</td><td>10:30 PM</td><td>Bedtime prayer — Sai Baba is "put to sleep"</td></tr>
+    </tbody>
+  </table>
+
+  <p style="font-weight:600;font-size:15px;margin:20px 0 12px;color:var(--maroon);">Day Trips from Shirdi</p>
+  <div class="cards-grid">
+    <div class="card card-accent">
+      <div class="card-title">Shani Shingnapur (75 km)</div>
+      <div class="card-body">Famous Lord Shani temple. No doors on houses in the village. ~1.5 hrs drive. Half-day trip. Cab: ~₹1,200–1,500 return</div>
+    </div>
+    <div class="card card-accent">
+      <div class="card-title">Nashik (50 km)</div>
+      <div class="card-body">Panchavati, Trimbakeshwar Jyotirlinga, Ram Kund. ~1 hr drive. Full-day trip recommended.</div>
+    </div>
+    <div class="card card-accent">
+      <div class="card-title">Aurangabad / Ellora (145 km)</div>
+      <div class="card-body">UNESCO caves, Bibi Ka Maqbara. 2.5 hrs drive. Full-day trip if time permits.</div>
+    </div>
+  </div>
+
+  <div class="highlight saffron">
+    <strong>📱 Must-Do: Book Online Darshan Pass</strong> — Visit <strong>sai.org.in</strong> → Online Services → Darshan. Free pass allows you to skip the regular queue. Without pass, regular queue can take 3–5 hours. Book for specific date/time slot. Print or keep screenshot. Mandatory for a group of 50!
+  </div>
+
+  <p style="font-weight:600;font-size:15px;margin:20px 0 12px;color:var(--maroon);">🍽️ Where to Eat in Shirdi</p>
+  <div class="cards-grid">
+    <div class="card">
+      <div class="card-title">Sai Prasadalay (Free)</div>
+      <div class="card-body">Temple trust's free meal service (Annadan). Serves 50,000+ devotees daily. Pure veg. Available limited times.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Hotel Saish Restaurant</div>
+      <div class="card-body">Popular group restaurant. Pure veg Maharashtrian thali. Group booking available. ₹120–180/meal.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Local Dhabas (Pimpalwadi Rd)</div>
+      <div class="card-body">Sabudana khichdi, Poha, Misal Pav, Puran Poli. Budget-friendly. ₹50–100/meal.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== PACKING ===== -->
+<div id="sec-packing" class="section">
+  <p class="sec-title">Packing Guide & Prerequisites</p>
+  <p class="sec-desc">What to carry, what to prepare, and who needs what for a 6-day pilgrimage trip in August monsoon</p>
+
+  <div class="pack-section">
+    <div class="pack-title">👗 Clothing (Monsoon + Pilgrimage-appropriate)</div>
+    <div class="pack-items">
+      <div class="pack-item"><span class="dot"></span>2–3 cotton kurtas/sarees (ladies)</div>
+      <div class="pack-item"><span class="dot"></span>2–3 cotton shirts/pants (gents)</div>
+      <div class="pack-item"><span class="dot"></span>1 formal pooja attire (bright colors)</div>
+      <div class="pack-item"><span class="dot green"></span>Light rain jacket / poncho</div>
+      <div class="pack-item"><span class="dot green"></span>Waterproof sandals / slippers</div>
+      <div class="pack-item"><span class="dot"></span>Comfortable walking shoes</div>
+      <div class="pack-item"><span class="dot maroon"></span>Stole / dupatta (head covering)</div>
+      <div class="pack-item"><span class="dot maroon"></span>Light sweater (train AC)</div>
+    </div>
+  </div>
+
+  <div class="pack-section">
+    <div class="pack-title">💊 Health & Hygiene Essentials</div>
+    <div class="pack-items">
+      <div class="pack-item"><span class="dot maroon"></span>Personal medicines + prescription</div>
+      <div class="pack-item"><span class="dot maroon"></span>ORS packets (dehydration)</div>
+      <div class="pack-item"><span class="dot maroon"></span>Paracetamol / Digene</div>
+      <div class="pack-item"><span class="dot maroon"></span>Mosquito repellent (cream)</div>
+      <div class="pack-item"><span class="dot"></span>Sanitizer + wet wipes</div>
+      <div class="pack-item"><span class="dot"></span>Sunscreen SPF 30+</div>
+      <div class="pack-item"><span class="dot green"></span>Small first aid kit</div>
+      <div class="pack-item"><span class="dot green"></span>Face mask (crowd control)</div>
+    </div>
+  </div>
+
+  <div class="pack-section">
+    <div class="pack-title">🛕 Pooja / Spiritual Items</div>
+    <div class="pack-items">
+      <div class="pack-item"><span class="dot"></span>Small Sai Baba photo/idol</div>
+      <div class="pack-item"><span class="dot"></span>Incense sticks (agarbatti)</div>
+      <div class="pack-item"><span class="dot maroon"></span>Flowers / rose petals (small pack)</div>
+      <div class="pack-item"><span class="dot maroon"></span>Coconut (1 per family)</div>
+      <div class="pack-item"><span class="dot"></span>Prasad to offer (sweets)</div>
+      <div class="pack-item"><span class="dot green"></span>Prayer book / Sai Satcharitra</div>
+    </div>
+  </div>
+
+  <div class="pack-section">
+    <div class="pack-title">🧴 Train Journey Essentials</div>
+    <div class="pack-items">
+      <div class="pack-item"><span class="dot blue"></span>Water bottles (2L carry)</div>
+      <div class="pack-item"><span class="dot blue"></span>Dry snacks (chivda, biscuits)</div>
+      <div class="pack-item"><span class="dot blue"></span>Bedroll / thin blanket</div>
+      <div class="pack-item"><span class="dot blue"></span>Travel pillow (neck pillow)</div>
+      <div class="pack-item"><span class="dot"></span>Power bank + charger</div>
+      <div class="pack-item"><span class="dot"></span>Earphones + entertainment</div>
+      <div class="pack-item"><span class="dot green"></span>Small padlock (for luggage)</div>
+      <div class="pack-item"><span class="dot green"></span>Tiffin box (home cooked meal)</div>
+    </div>
+  </div>
+
+  <div class="pack-section">
+    <div class="pack-title">📄 Documents & Money</div>
+    <div class="pack-items">
+      <div class="pack-item"><span class="dot maroon"></span>Aadhaar / ID card (original)</div>
+      <div class="pack-item"><span class="dot maroon"></span>Train ticket (print + digital)</div>
+      <div class="pack-item"><span class="dot maroon"></span>Hotel booking confirmation</div>
+      <div class="pack-item"><span class="dot maroon"></span>Darshan pass (printed)</div>
+      <div class="pack-item"><span class="dot"></span>Cash ₹3,000–5,000 per person</div>
+      <div class="pack-item"><span class="dot"></span>UPI / Debit card</div>
+      <div class="pack-item"><span class="dot green"></span>Emergency contact list</div>
+    </div>
+  </div>
+
+  <p style="font-weight:600;font-size:15px;margin:20px 0 12px;color:var(--maroon);">Prerequisites — What to Arrange Before the Trip</p>
+  <ul class="checklist">
+    <li><span class="check-icon">✓</span><div><strong>IRCTC ID for each adult</strong> — All adults must have an active IRCTC account. Create at irctc.co.in at least 3–4 months before travel.</div></li>
+    <li><span class="check-icon">✓</span><div><strong>Group Leader / Tour Coordinator</strong> — Designate 1–2 leaders for the group. They handle group bookings, headcount, communication.</div></li>
+    <li><span class="check-icon">✓</span><div><strong>WhatsApp Group</strong> — Create a group for all 50 members. Share updates, timings, hotel details, emergency contacts.</div></li>
+    <li><span class="check-icon warn">!</span><div><strong>Medical Fitness Check</strong> — Elderly members and those with chronic conditions should get doctor clearance for train travel and walking in crowds.</div></li>
+    <li><span class="check-icon">✓</span><div><strong>Online Darshan Pass</strong> — Book at sai.org.in for Aug 15 and Aug 16. Each person needs their own pass with ID proof.</div></li>
+    <li><span class="check-icon">✓</span><div><strong>Hotel Group Booking</strong> — Call hotels directly. Confirm group rates, early check-in (for Aug 15 evening), late checkout (Aug 18 morning).</div></li>
+    <li><span class="check-icon">✓</span><div><strong>Transport Booking</strong> — Pre-book mini-buses (4 tempo travellers for 50 people) from Manmad to Shirdi for Aug 15 evening and return.</div></li>
+    <li><span class="check-icon warn">!</span><div><strong>Train Ticket Booking</strong> — Start from 120 days in advance (approx. April 12 for Aug 14 journey). Don't wait!</div></li>
+    <li><span class="check-icon">✓</span><div><strong>Collect Advance from Members</strong> — Collect ₹6,000–8,000 per person advance at least 45 days before trip to cover deposits.</div></li>
+    <li><span class="check-icon">✓</span><div><strong>Insurance</strong> — Consider group travel insurance (₹200–400/person). Covers medical emergencies, trip cancellation.</div></li>
+  </ul>
+</div>
+
+<!-- ===== BOOKING ===== -->
+<div id="sec-booking" class="section">
+  <p class="sec-title">Booking Timeline & Action Plan</p>
+  <p class="sec-desc">Day-wise countdown, train ticket booking windows, advance money schedule — Aug 14 departure from KZE</p>
+
+  <div class="alert">
+    <span class="alert-icon">🚨</span>
+    <div><strong>Critical:</strong> Today is May 13, 2026. Departure is Aug 14 — only <strong>93 days away</strong>. IRCTC opens booking 120 days before travel, meaning tickets for Aug 14 opened on <strong>April 16, 2026</strong>. Seats may already be filling up. <strong>Book train tickets TODAY without fail!</strong></div>
+  </div>
+
+  <!-- TRAIN BOOKING TIMELINE -->
+  <p class="sec-title" style="font-size:20px;margin-bottom:6px;">🚂 Train Ticket Booking — Detailed Timeline</p>
+  <p style="font-size:13.5px;color:var(--muted);margin-bottom:18px;">Three booking windows exist. The earlier you book, the better the seat availability and lower the fare.</p>
+
+  <div style="overflow-x:auto;margin-bottom:28px;">
+  <table class="cost-table" style="min-width:640px;">
+    <thead>
+      <tr>
+        <th style="width:130px;">Window</th>
+        <th>Opens On</th>
+        <th>Quota Type</th>
+        <th>How to Book</th>
+        <th>Seats Available</th>
+        <th>Fare</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr style="background:var(--saffron-lt);">
+        <td><strong style="color:var(--saffron-dk);">🟠 Advance<br>(120 days)</strong></td>
+        <td><strong>April 16, 2026</strong><br><span style="font-size:12px;color:var(--muted);">Already open!</span></td>
+        <td>General Quota<br>Group Quota</td>
+        <td>irctc.co.in<br>groups.irctc.co.in</td>
+        <td>Best — full quota available</td>
+        <td>Base fare<br>(lowest)</td>
+      </tr>
+      <tr>
+        <td><strong style="color:var(--gold);">🟡 Current Window</strong></td>
+        <td><strong>Now (May 13)</strong><br><span style="font-size:12px;color:var(--muted);">93 days to go</span></td>
+        <td>General Quota<br>WL/RAC likely</td>
+        <td>irctc.co.in</td>
+        <td>Moderate — some classes may show WL</td>
+        <td>Base fare</td>
+      </tr>
+      <tr>
+        <td><strong style="color:var(--blue-d);">🔵 Tatkal<br>(1 day before)</strong></td>
+        <td><strong>Aug 13, 2026</strong><br><span style="font-size:12px;color:var(--muted);">10:00 AM (AC) / 11:00 AM (SL)</span></td>
+        <td>Tatkal Quota</td>
+        <td>irctc.co.in only</td>
+        <td>Limited — 30% of coach</td>
+        <td>Base + Tatkal surcharge (30–50% extra)</td>
+      </tr>
+      <tr>
+        <td><strong style="color:var(--maroon);">🔴 Premium Tatkal</strong></td>
+        <td><strong>Aug 13, 2026</strong><br><span style="font-size:12px;color:var(--muted);">From 10:00 AM</span></td>
+        <td>Dynamic Pricing</td>
+        <td>irctc.co.in</td>
+        <td>Last resort only</td>
+        <td>Dynamic — can be 2–3× base fare</td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+
+  <!-- WHAT TO DO NOW -->
+  <div style="background:var(--green-lt);border:1px solid #a8d5aa;border-radius:var(--radius);padding:16px 20px;margin-bottom:28px;font-size:14px;color:var(--green-d);">
+    <strong>✅ Immediate Action (Do This Today):</strong>
+    <ol style="padding-left:20px;margin-top:8px;line-height:2;">
+      <li>Login to irctc.co.in → Search Train 12617 → Aug 14 → KZE → MMR</li>
+      <li>Check availability in 3AC / SL. If seats show WL (Waitlist), note the WL number — WL up to 30–40 usually gets confirmed.</li>
+      <li>Book in batches of 6 passengers per IRCTC ID. You need 9 separate bookings for 50 people.</li>
+      <li>For return Train 12618: search Aug 18 → MMR → KZE. Book simultaneously.</li>
+      <li>Alternatively, contact a <strong>Group Travel Agent</strong> who can use Group Quota (min 10 passengers, seats guaranteed in same coach).</li>
+    </ol>
+  </div>
+
+  <!-- BOOKING STEP-BY-STEP CALENDAR -->
+  <p class="sec-title" style="font-size:20px;margin-bottom:6px;">📅 Month-by-Month Booking Calendar</p>
+  <p style="font-size:13.5px;color:var(--muted);margin-bottom:18px;">What to do each month from now to departure</p>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-bottom:28px;">
+    <div style="background:var(--card);border:1.5px solid var(--saffron);border-radius:var(--radius);padding:16px;">
+      <div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--saffron-dk);margin-bottom:6px;">MAY 2026 · NOW</div>
+      <ul style="font-size:13px;color:var(--text);padding-left:16px;line-height:1.9;">
+        <li><strong>Book train tickets immediately</strong></li>
+        <li>Collect member registrations</li>
+        <li>Identify group leader & treasurer</li>
+        <li>Create WhatsApp group</li>
+        <li>Collect 1st advance installment</li>
+      </ul>
+    </div>
+    <div style="background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:16px;">
+      <div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin-bottom:6px;">JUNE 2026</div>
+      <ul style="font-size:13px;color:var(--text);padding-left:16px;line-height:1.9;">
+        <li>Book Shirdi hotels (25 rooms)</li>
+        <li>Book Manmad tempo travellers</li>
+        <li>Book flights (air travel members)</li>
+        <li>Collect 2nd advance installment</li>
+        <li>Book Manmad stay (1 night)</li>
+      </ul>
+    </div>
+    <div style="background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:16px;">
+      <div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin-bottom:6px;">JULY 2026</div>
+      <ul style="font-size:13px;color:var(--text);padding-left:16px;line-height:1.9;">
+        <li>Book Shirdi darshan passes (sai.org.in)</li>
+        <li>Collect final payment from all members</li>
+        <li>Confirm all bookings (hotel/train)</li>
+        <li>Arrange group ID card / badge</li>
+        <li>Check WL ticket confirmation status</li>
+      </ul>
+    </div>
+    <div style="background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:16px;">
+      <div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin-bottom:6px;">AUG 1–13, 2026</div>
+      <ul style="font-size:13px;color:var(--text);padding-left:16px;line-height:1.9;">
+        <li>Pre-departure meeting (Aug 7)</li>
+        <li>Distribute printed tickets + darshan passes</li>
+        <li>Print hotel confirmations</li>
+        <li>Finalize packing</li>
+        <li>Aug 13 — Tatkal booking if any seats remaining</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ADVANCE MONEY SCHEDULE -->
+  <p class="sec-title" style="font-size:20px;margin-bottom:6px;">💰 Advance Money Collection Schedule</p>
+  <p style="font-size:13.5px;color:var(--muted);margin-bottom:18px;">Staggered collection tied to booking milestones — per person amounts by travel class</p>
+
+  <div style="overflow-x:auto;margin-bottom:20px;">
+  <table class="cost-table" style="min-width:680px;">
+    <thead>
+      <tr>
+        <th>Installment</th>
+        <th>Due Date</th>
+        <th>Purpose</th>
+        <th>Sleeper (SL)</th>
+        <th>3rd AC (3A)</th>
+        <th>2nd AC (2A)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>1st Installment</strong><br><span style="font-size:11px;color:var(--muted);">Registration advance</span></td>
+        <td><strong>By May 25, 2026</strong></td>
+        <td>Train ticket (onward + return) + registration confirm</td>
+        <td style="font-weight:600;color:var(--maroon);">₹1,200</td>
+        <td style="font-weight:600;color:var(--maroon);">₹2,800</td>
+        <td style="font-weight:600;color:var(--maroon);">₹4,200</td>
+      </tr>
+      <tr>
+        <td><strong>2nd Installment</strong><br><span style="font-size:11px;color:var(--muted);">Hotel + transport</span></td>
+        <td><strong>By June 25, 2026</strong></td>
+        <td>Hotel deposit (3 nights) + transport booking</td>
+        <td style="font-weight:600;color:var(--maroon);">₹2,000</td>
+        <td style="font-weight:600;color:var(--maroon);">₹3,500</td>
+        <td style="font-weight:600;color:var(--maroon);">₹3,500</td>
+      </tr>
+      <tr>
+        <td><strong>3rd Installment</strong><br><span style="font-size:11px;color:var(--muted);">Final balance</span></td>
+        <td><strong>By July 31, 2026</strong></td>
+        <td>Food, darshan, local transport, miscellaneous</td>
+        <td style="font-weight:600;color:var(--maroon);">₹2,500</td>
+        <td style="font-weight:600;color:var(--maroon);">₹4,000</td>
+        <td style="font-weight:600;color:var(--maroon);">₹4,500</td>
+      </tr>
+      <tr class="total-row">
+        <td colspan="3"><strong>Total Per Person (Train + Hotel + All Expenses)</strong></td>
+        <td><strong>₹5,700</strong></td>
+        <td><strong>₹10,300</strong></td>
+        <td><strong>₹12,200</strong></td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-bottom:28px;">
+    <div style="background:var(--saffron-lt);border-radius:var(--radius);padding:14px 16px;">
+      <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--saffron-dk);">Group Total Collection (50 people)</div>
+      <div style="font-size:13px;color:var(--text);margin-top:8px;line-height:1.9;">
+        Sleeper Option: <strong>₹2,85,000</strong><br>
+        3AC Option: <strong>₹5,15,000</strong><br>
+        2AC Option: <strong>₹6,10,000</strong>
+      </div>
+    </div>
+    <div style="background:var(--green-lt);border-radius:var(--radius);padding:14px 16px;">
+      <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--green-d);">Emergency Buffer Fund</div>
+      <div style="font-size:13px;color:var(--text);margin-top:8px;line-height:1.9;">
+        Collect ₹300 extra per person → <strong>₹15,000 buffer</strong> for medical emergencies, cancellations, last-minute costs. Refund unused amount after trip.
+      </div>
+    </div>
+    <div style="background:var(--maroon-lt);border-radius:var(--radius);padding:14px 16px;">
+      <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--maroon);">Cancellation Policy</div>
+      <div style="font-size:13px;color:var(--text);margin-top:8px;line-height:1.9;">
+        Cancel before 48 hrs → partial refund (IRCTC rules). Cancel within 4–48 hrs → 25% charge. Under 4 hrs or no-show → no refund. Advance to be forfeited if member drops out after hotel booking.
+      </div>
+    </div>
+  </div>
+
+  <!-- TATKAL FARE DETAILS -->
+  <p class="sec-title" style="font-size:20px;margin-bottom:6px;">⚡ Tatkal Fare Details (Emergency Booking)</p>
+  <p style="font-size:13.5px;color:var(--muted);margin-bottom:14px;">Only if regular quota is full. Tatkal opens 1 day before (Aug 13 for Aug 14 journey).</p>
+  <div style="overflow-x:auto;margin-bottom:28px;">
+  <table class="cost-table" style="min-width:560px;">
+    <thead>
+      <tr><th>Class</th><th>Base Fare (KZE–MMR)</th><th>Tatkal Surcharge</th><th>Total Tatkal Fare</th><th>Booking Time</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Sleeper (SL)</td>
+        <td>~₹460</td>
+        <td>₹100–200</td>
+        <td><strong>~₹560–660</strong></td>
+        <td>11:00 AM Aug 13</td>
+      </tr>
+      <tr>
+        <td>3rd AC (3A)</td>
+        <td>~₹1,200</td>
+        <td>₹300–400</td>
+        <td><strong>~₹1,500–1,600</strong></td>
+        <td>10:00 AM Aug 13</td>
+      </tr>
+      <tr>
+        <td>2nd AC (2A)</td>
+        <td>~₹1,850</td>
+        <td>₹400–500</td>
+        <td><strong>~₹2,250–2,350</strong></td>
+        <td>10:00 AM Aug 13</td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="steps">
+    <div class="step-item">
+      <div class="step-num">1</div>
+      <div class="step-content">
+        <div class="step-title">🚂 Book Train Tickets — TODAY (May 2026)</div>
+        <div class="step-body">irctc.co.in → Train 12617 → Aug 14 → KZE to MMR. Book 9 transactions of 6 passengers each. Simultaneously book return 12618 → Aug 18 → MMR to KZE. Collect 1st installment from all 50 members this week to fund bookings.</div>
+      </div>
+    </div>
+    <div class="step-item">
+      <div class="step-num">2</div>
+      <div class="step-content">
+        <div class="step-title">🏨 Book Shirdi Hotels — By June 10</div>
+        <div class="step-body">Call hotels directly. Book 25 rooms × 3 nights (Aug 15–18). Confirm early check-in at ~7 PM on Aug 15. Pay ₹500–1,000/room token. Also book 25 rooms for 1 night at Manmad (Aug 18) near station.</div>
+      </div>
+    </div>
+    <div class="step-item">
+      <div class="step-num">3</div>
+      <div class="step-content">
+        <div class="step-title">🛕 Book Darshan Passes — By June 30</div>
+        <div class="step-body">sai.org.in → Online Services → Darshan Pass → Aug 16 & 17 slots. Each member needs their own Aadhaar-linked pass. Free. Collect all 50 Aadhaar numbers from registration form. Group coordinator books on behalf.</div>
+      </div>
+    </div>
+    <div class="step-item">
+      <div class="step-num">4</div>
+      <div class="step-content">
+        <div class="step-title">🚌 Book Transport Manmad ↔ Shirdi — By July 1</div>
+        <div class="step-body">4 Tempo Travellers (14-seater each). Pre-book from Manmad local operators. Confirm pickup at Manmad station on Aug 15 at ~17:45. Return Shirdi → Manmad on Aug 18 at 07:00 AM. Advance: ₹2,000 per vehicle.</div>
+      </div>
+    </div>
+    <div class="step-item">
+      <div class="step-num">5</div>
+      <div class="step-content">
+        <div class="step-title">✈️ Book Flights — By June 1 (Air Travel Members)</div>
+        <div class="step-body">IXE → BOM for Aug 14 morning. Return BOM → IXE for Aug 18/19. Book NOW — Aug 14–18 is Independence Day long weekend, fares will surge. Budget ₹5,000–7,500 per person per sector.</div>
+      </div>
+    </div>
+    <div class="step-item">
+      <div class="step-num">6</div>
+      <div class="step-content">
+        <div class="step-title">📋 Pre-departure Meeting — Aug 7</div>
+        <div class="step-body">All 50 members present. Distribute: printed tickets, hotel confirmation, darshan passes, group ID cards, emergency contact sheet. Headcount and final confirmation. Briefing on train coach numbers, reporting time (18:30 at KZE), do's and don'ts.</div>
+      </div>
+    </div>
+    <div class="step-item">
+      <div class="step-num">7</div>
+      <div class="step-content">
+        <div class="step-title">📌 Day of Departure — Aug 14</div>
+        <div class="step-body">Report at KZE by 18:30. Group leader does headcount. Train departs 19:50. Carry printed ticket + Aadhaar. Group leader holds master passenger list for TTE check. All 50 members ideally in 2–3 adjacent coaches.</div>
+      </div>
+    </div>
+  </div>
+
+  <p style="font-weight:600;font-size:15px;margin:20px 0 12px;color:var(--maroon);">Key Booking Resources</p>
+  <div class="cards-grid">
+    <div class="card"><div class="card-title">🎫 Train Tickets</div><div class="card-body"><strong>irctc.co.in</strong> or IRCTC Rail Connect app. Group: groups.irctc.co.in</div></div>
+    <div class="card"><div class="card-title">🛕 Darshan Pass</div><div class="card-body"><strong>sai.org.in</strong> → Online Services → Darshan Pass</div></div>
+    <div class="card"><div class="card-title">🏨 Hotel Booking</div><div class="card-body">MakeMyTrip, OYO, or call hotels directly for group rates.</div></div>
+    <div class="card"><div class="card-title">✈️ Flight Booking</div><div class="card-body"><strong>goindigo.in</strong>, Air India, MakeMyTrip for IXE → BOM</div></div>
+  </div>
+
+  <div class="highlight green">
+    <strong>📞 Useful Contact Numbers:</strong>
+    <ul>
+      <li>IRCTC Group Booking Helpline: 0755-6610661</li>
+      <li>Shirdi Sai Sansthan: 02423-258770 (darshan/accommodations)</li>
+      <li>Mangalore Airport (IXE): 0824-2225601</li>
+      <li>Manmad Railway Enquiry: 135 (or SMS "RAIL" to 139)</li>
+      <li>Shirdi Police: 02423-258500</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===== REGISTRATION ===== -->
+<div id="sec-registration" class="section">
+  <p class="sec-title">Member Registration</p>
+  <p class="sec-desc">Collect these details from every pilgrim before booking. All fields required for IRCTC ticket booking and Shirdi darshan pass.</p>
+
+  <div class="alert">
+    <span class="alert-icon">📌</span>
+    <div><strong>Why This is Mandatory:</strong> IRCTC requires passenger name exactly as on ID, age, gender, and berth preference for every ticket. Shirdi Sai Sansthan requires Aadhaar number for online darshan pass. Collect this from all 50 members by <strong>May 25, 2026</strong> along with the 1st installment.</div>
+  </div>
+
+  <!-- INTERACTIVE REGISTRATION FORM -->
+  <p style="font-weight:600;font-size:15px;margin-bottom:14px;color:var(--maroon);">📋 Add Member Details</p>
+
+  <div style="background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin-bottom:24px;">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-bottom:14px;">
+      <div>
+        <label style="font-size:12px;font-weight:600;color:var(--muted);display:block;margin-bottom:4px;">Serial No.</label>
+        <input type="text" id="reg-serial" placeholder="Auto" style="width:100%;padding:8px 10px;border:1px solid var(--border);border-radius:8px;font-size:13px;background:var(--bg);" readonly>
+      </div>
+      <div>
+        <label style="font-size:12px;font-weight:600;color:var(--muted);display:block;margin-bottom:4px;">Full Name (as on Aadhaar) *</label>
+        <input type="text" id="reg-name" placeholder="e.g. Suresh Kumar Nair" style="width:100%;padding:8px 10px;border:1px solid var(--border);border-radius:8px;font-size:13px;">
+      </div>
+      <div>
+        <label style="font-size:12px;font-weight:600;color:var(--muted);display:block;margin-bottom:4px;">Age *</label>
+        <input type="number" id="reg-age" placeholder="e.g. 45" min="1" max="110" style="width:100%;padding:8px 10px;border:1px solid var(--border);border-radius:8px;font-size:13px;">
+      </div>
+      <div>
+        <label style="font-size:12px;font-weight:600;color:var(--muted);display:block;margin-bottom:4px;">Gender *</label>
+        <select id="reg-gender" style="width:100%;padding:8px 10px;border:1px solid var(--border);border-radius:8px;font-size:13px;background:var(--card);">
+          <option value="">Select</option>
+          <option>Male</option>
+          <option>Female</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div>
+        <label style="font-size:12px;font-weight:600;color:var(--muted);display:block;margin-bottom:4px;">Aadhaar Number *</label>
+        <input type="text" id="reg-aadhaar" placeholder="XXXX XXXX XXXX" maxlength="14" style="width:100%;padding:8px 10px;border:1px solid var(--border);border-radius:8px;font-size:13px;">
+      </div>
+      <div>
+        <label style="font-size:12px;font-weight:600;color:var(--muted);display:block;margin-bottom:4px;">Mobile Number *</label>
+        <input type="tel" id="reg-mobile" placeholder="e.g. 9876543210" maxlength="10" style="width:100%;padding:8px 10px;border:1px solid var(--border);border-radius:8px;font-size:13px;">
+      </div>
+      <div style="grid-column:span 2;">
+        <label style="font-size:12px;font-weight:600;color:var(--muted);display:block;margin-bottom:4px;">Full Address *</label>
+        <input type="text" id="reg-address" placeholder="House/Street, Town, District, State, PIN" style="width:100%;padding:8px 10px;border:1px solid var(--border);border-radius:8px;font-size:13px;">
+      </div>
+      <div>
+        <label style="font-size:12px;font-weight:600;color:var(--muted);display:block;margin-bottom:4px;">Travel Class *</label>
+        <select id="reg-class" style="width:100%;padding:8px 10px;border:1px solid var(--border);border-radius:8px;font-size:13px;background:var(--card);">
+          <option value="">Select</option>
+          <option>Sleeper (SL)</option>
+          <option>3rd AC (3A)</option>
+          <option>2nd AC (2A)</option>
+          <option>Air Travel (IXE→BOM)</option>
+        </select>
+      </div>
+      <div>
+        <label style="font-size:12px;font-weight:600;color:var(--muted);display:block;margin-bottom:4px;">Berth Preference</label>
+        <select id="reg-berth" style="width:100%;padding:8px 10px;border:1px solid var(--border);border-radius:8px;font-size:13px;background:var(--card);">
+          <option value="">No preference</option>
+          <option>Lower Berth</option>
+          <option>Middle Berth</option>
+          <option>Upper Berth</option>
+          <option>Side Lower</option>
+          <option>Side Upper</option>
+        </select>
+      </div>
+      <div>
+        <label style="font-size:12px;font-weight:600;color:var(--muted);display:block;margin-bottom:4px;">Food Preference</label>
+        <select id="reg-food" style="width:100%;padding:8px 10px;border:1px solid var(--border);border-radius:8px;font-size:13px;background:var(--card);">
+          <option>Vegetarian</option>
+          <option>Vegan</option>
+          <option>No preference</option>
+        </select>
+      </div>
+      <div>
+        <label style="font-size:12px;font-weight:600;color:var(--muted);display:block;margin-bottom:4px;">Any Medical Condition?</label>
+        <input type="text" id="reg-medical" placeholder="e.g. Diabetic, BP (or None)" style="width:100%;padding:8px 10px;border:1px solid var(--border);border-radius:8px;font-size:13px;">
+      </div>
+      <div>
+        <label style="font-size:12px;font-weight:600;color:var(--muted);display:block;margin-bottom:4px;">Emergency Contact Name</label>
+        <input type="text" id="reg-ecname" placeholder="Name of relative/friend" style="width:100%;padding:8px 10px;border:1px solid var(--border);border-radius:8px;font-size:13px;">
+      </div>
+      <div>
+        <label style="font-size:12px;font-weight:600;color:var(--muted);display:block;margin-bottom:4px;">Emergency Contact Mobile</label>
+        <input type="tel" id="reg-ecmobile" placeholder="10-digit mobile" maxlength="10" style="width:100%;padding:8px 10px;border:1px solid var(--border);border-radius:8px;font-size:13px;">
+      </div>
+      <div>
+        <label style="font-size:12px;font-weight:600;color:var(--muted);display:block;margin-bottom:4px;">Advance Paid (₹)</label>
+        <input type="number" id="reg-advance" placeholder="e.g. 1200" style="width:100%;padding:8px 10px;border:1px solid var(--border);border-radius:8px;font-size:13px;">
+      </div>
+      <div>
+        <label style="font-size:12px;font-weight:600;color:var(--muted);display:block;margin-bottom:4px;">Payment Date</label>
+        <input type="date" id="reg-paydate" style="width:100%;padding:8px 10px;border:1px solid var(--border);border-radius:8px;font-size:13px;">
+      </div>
+    </div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;">
+      <button onclick="addMember()" style="background:var(--maroon);color:#fff;border:none;border-radius:8px;padding:10px 22px;font-size:13.5px;font-weight:600;cursor:pointer;">+ Add Member</button>
+      <button onclick="clearForm()" style="background:none;border:1px solid var(--border);border-radius:8px;padding:10px 18px;font-size:13.5px;cursor:pointer;color:var(--muted);">Clear</button>
+    </div>
+    <div id="reg-error" style="color:#c0392b;font-size:13px;margin-top:8px;display:none;"></div>
+  </div>
+
+  <!-- SUMMARY STATS -->
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-bottom:20px;" id="stats-row">
+    <div style="background:var(--saffron-lt);border-radius:var(--radius);padding:14px;text-align:center;">
+      <div style="font-size:28px;font-weight:700;color:var(--saffron-dk);" id="stat-total">0</div>
+      <div style="font-size:12px;color:var(--muted);margin-top:2px;">Total Registered</div>
+    </div>
+    <div style="background:var(--blue-lt);border-radius:var(--radius);padding:14px;text-align:center;">
+      <div style="font-size:28px;font-weight:700;color:var(--blue-d);" id="stat-male">0</div>
+      <div style="font-size:12px;color:var(--muted);margin-top:2px;">Male</div>
+    </div>
+    <div style="background:var(--maroon-lt);border-radius:var(--radius);padding:14px;text-align:center;">
+      <div style="font-size:28px;font-weight:700;color:var(--maroon);" id="stat-female">0</div>
+      <div style="font-size:12px;color:var(--muted);margin-top:2px;">Female</div>
+    </div>
+    <div style="background:var(--green-lt);border-radius:var(--radius);padding:14px;text-align:center;">
+      <div style="font-size:28px;font-weight:700;color:var(--green-d);" id="stat-sl">0</div>
+      <div style="font-size:12px;color:var(--muted);margin-top:2px;">Sleeper</div>
+    </div>
+    <div style="background:var(--gold-lt);border-radius:var(--radius);padding:14px;text-align:center;">
+      <div style="font-size:28px;font-weight:700;color:var(--gold);" id="stat-ac">0</div>
+      <div style="font-size:12px;color:var(--muted);margin-top:2px;">3AC / 2AC</div>
+    </div>
+    <div style="background:var(--saffron-lt);border-radius:var(--radius);padding:14px;text-align:center;">
+      <div style="font-size:24px;font-weight:700;color:var(--saffron-dk);" id="stat-advance">₹0</div>
+      <div style="font-size:12px;color:var(--muted);margin-top:2px;">Advance Collected</div>
+    </div>
+  </div>
+
+  <!-- MEMBERS TABLE -->
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;flex-wrap:wrap;gap:8px;">
+    <p style="font-weight:600;font-size:15px;color:var(--maroon);">Registered Members List</p>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;">
+      <button onclick="printTable()" style="background:var(--maroon);color:#fff;border:none;border-radius:8px;padding:7px 16px;font-size:12.5px;cursor:pointer;">🖨 Print List</button>
+      <button onclick="exportCSV()" style="background:none;border:1px solid var(--border);border-radius:8px;padding:7px 14px;font-size:12.5px;cursor:pointer;color:var(--muted);">📥 Export CSV</button>
+    </div>
+  </div>
+
+  <div style="overflow-x:auto;">
+  <table id="member-table" style="width:100%;border-collapse:collapse;font-size:12.5px;min-width:900px;">
+    <thead>
+      <tr style="background:var(--maroon);color:#fff;">
+        <th style="padding:9px 10px;text-align:left;font-weight:600;">#</th>
+        <th style="padding:9px 10px;text-align:left;font-weight:600;">Name</th>
+        <th style="padding:9px 10px;text-align:left;font-weight:600;">Age</th>
+        <th style="padding:9px 10px;text-align:left;font-weight:600;">Gender</th>
+        <th style="padding:9px 10px;text-align:left;font-weight:600;">Aadhaar</th>
+        <th style="padding:9px 10px;text-align:left;font-weight:600;">Mobile</th>
+        <th style="padding:9px 10px;text-align:left;font-weight:600;">Address</th>
+        <th style="padding:9px 10px;text-align:left;font-weight:600;">Class</th>
+        <th style="padding:9px 10px;text-align:left;font-weight:600;">Berth</th>
+        <th style="padding:9px 10px;text-align:left;font-weight:600;">Medical</th>
+        <th style="padding:9px 10px;text-align:left;font-weight:600;">Emergency Contact</th>
+        <th style="padding:9px 10px;text-align:left;font-weight:600;">Advance (₹)</th>
+        <th style="padding:9px 10px;text-align:left;font-weight:600;">Paid On</th>
+        <th style="padding:9px 10px;text-align:left;font-weight:600;">Action</th>
+      </tr>
+    </thead>
+    <tbody id="member-tbody">
+      <tr id="empty-row">
+        <td colspan="14" style="text-align:center;padding:24px;color:var(--muted);font-size:13px;">No members added yet. Use the form above to register pilgrims.</td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+
+  <!-- IRCTC REQUIRED FIELDS NOTE -->
+  <div style="margin-top:28px;">
+    <p style="font-weight:600;font-size:15px;color:var(--maroon);margin-bottom:12px;">📜 IRCTC Mandatory Fields for Ticket Booking</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;">
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:8px;padding:12px 14px;font-size:13px;">
+        <div style="font-weight:600;color:var(--text);margin-bottom:4px;">Passenger Name</div>
+        <div style="color:var(--muted);">Exactly as on Aadhaar / passport. No initials — full name only.</div>
+      </div>
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:8px;padding:12px 14px;font-size:13px;">
+        <div style="font-weight:600;color:var(--text);margin-bottom:4px;">Age</div>
+        <div style="color:var(--muted);">Completed years as on travel date (Aug 14). Children 5–11 at half fare; under 5 free (no seat).</div>
+      </div>
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:8px;padding:12px 14px;font-size:13px;">
+        <div style="font-weight:600;color:var(--text);margin-bottom:4px;">Gender</div>
+        <div style="color:var(--muted);">Male / Female / Transgender. Required for berth allocation policy.</div>
+      </div>
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:8px;padding:12px 14px;font-size:13px;">
+        <div style="font-weight:600;color:var(--text);margin-bottom:4px;">Berth Preference</div>
+        <div style="color:var(--muted);">Lower berth auto-allotted for senior citizens 60+, pregnant women, and persons with disability.</div>
+      </div>
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:8px;padding:12px 14px;font-size:13px;">
+        <div style="font-weight:600;color:var(--text);margin-bottom:4px;">ID Proof Type</div>
+        <div style="color:var(--muted);">Aadhaar / Voter ID / Passport / Driving License — carry original on train.</div>
+      </div>
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:8px;padding:12px 14px;font-size:13px;">
+        <div style="font-weight:600;color:var(--text);margin-bottom:4px;">Mobile Number</div>
+        <div style="color:var(--muted);">Registered IRCTC mobile — PNR SMS and OTP sent here. Must be valid.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  <strong>Shirdi Sai Baba Yatra 2025</strong> · Kanhangad to Shirdi · 50 Pilgrims<br>
+  "Sabka Malik Ek" — Sai Baba · Plan responsibly, travel safely, pray wholeheartedly
+</div>
+
+<script>
+function showTab(id, btn) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('sec-' + id).classList.add('active');
+  btn.classList.add('active');
+  window.scrollTo({ top: document.querySelector('.nav-wrap').offsetTop - 10, behavior: 'smooth' });
+}
+
+var members = [];
+
+function val(id) { return document.getElementById(id).value.trim(); }
+
+function addMember() {
+  var errEl = document.getElementById('reg-error');
+  errEl.style.display = 'none';
+  var name = val('reg-name'), age = val('reg-age'), gender = val('reg-gender'),
+      aadhaar = val('reg-aadhaar'), mobile = val('reg-mobile'),
+      address = val('reg-address'), cls = val('reg-class');
+  if (!name || !age || !gender || !aadhaar || !mobile || !address || !cls) {
+    errEl.textContent = '⚠ Please fill all required fields (marked *).';
+    errEl.style.display = 'block';
+    return;
+  }
+  if (aadhaar.replace(/\s/g,'').length < 12) {
+    errEl.textContent = '⚠ Aadhaar number must be 12 digits.';
+    errEl.style.display = 'block';
+    return;
+  }
+  if (mobile.length < 10) {
+    errEl.textContent = '⚠ Mobile number must be 10 digits.';
+    errEl.style.display = 'block';
+    return;
+  }
+  var sno = members.length + 1;
+  var m = {
+    sno: sno, name: name, age: parseInt(age), gender: gender,
+    aadhaar: aadhaar, mobile: mobile, address: address,
+    cls: cls, berth: val('reg-berth') || '—',
+    food: val('reg-food') || 'Vegetarian',
+    medical: val('reg-medical') || 'None',
+    ecname: val('reg-ecname') || '—', ecmobile: val('reg-ecmobile') || '—',
+    advance: parseInt(val('reg-advance')) || 0,
+    paydate: val('reg-paydate') || '—'
+  };
+  members.push(m);
+  renderTable();
+  updateStats();
+  clearForm();
+  document.getElementById('reg-serial').value = members.length + 1;
+}
+
+function renderTable() {
+  var tbody = document.getElementById('member-tbody');
+  if (members.length === 0) {
+    tbody.innerHTML = '<tr id="empty-row"><td colspan="14" style="text-align:center;padding:24px;color:var(--muted);font-size:13px;">No members added yet. Use the form above to register pilgrims.</td></tr>';
+    return;
+  }
+  tbody.innerHTML = members.map(function(m, i) {
+    var bg = i % 2 === 0 ? '' : 'background:#faf7f3;';
+    var gColor = m.gender === 'Male' ? 'var(--blue-d)' : m.gender === 'Female' ? 'var(--maroon)' : 'var(--muted)';
+    var clsBg = m.cls.includes('Sleeper') ? '#e8f0fb' : m.cls.includes('2nd') ? '#faf3dc' : m.cls.includes('3rd') ? '#eaf3de' : '#fdf0e5';
+    return '<tr style="' + bg + '">' +
+      '<td style="padding:8px 10px;border-bottom:1px solid var(--border);font-weight:600;color:var(--muted);">' + m.sno + '</td>' +
+      '<td style="padding:8px 10px;border-bottom:1px solid var(--border);font-weight:600;color:var(--text);">' + m.name + (m.age >= 60 ? ' <span style="background:#e8f0fb;color:var(--blue-d);font-size:10px;padding:1px 5px;border-radius:4px;font-weight:600;">SR</span>' : '') + '</td>' +
+      '<td style="padding:8px 10px;border-bottom:1px solid var(--border);">' + m.age + '</td>' +
+      '<td style="padding:8px 10px;border-bottom:1px solid var(--border);font-weight:600;color:' + gColor + ';">' + m.gender + '</td>' +
+      '<td style="padding:8px 10px;border-bottom:1px solid var(--border);font-family:monospace;letter-spacing:.5px;">' + m.aadhaar + '</td>' +
+      '<td style="padding:8px 10px;border-bottom:1px solid var(--border);">' + m.mobile + '</td>' +
+      '<td style="padding:8px 10px;border-bottom:1px solid var(--border);max-width:140px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="' + m.address + '">' + m.address + '</td>' +
+      '<td style="padding:8px 10px;border-bottom:1px solid var(--border);"><span style="background:' + clsBg + ';border-radius:5px;padding:2px 7px;font-size:11px;font-weight:600;">' + m.cls + '</span></td>' +
+      '<td style="padding:8px 10px;border-bottom:1px solid var(--border);font-size:12px;">' + m.berth + '</td>' +
+      '<td style="padding:8px 10px;border-bottom:1px solid var(--border);font-size:12px;" title="' + m.medical + '">' + (m.medical !== 'None' ? '<span style="color:#c0392b;font-weight:600;">' + m.medical + '</span>' : '<span style="color:var(--muted);">None</span>') + '</td>' +
+      '<td style="padding:8px 10px;border-bottom:1px solid var(--border);font-size:12px;">' + m.ecname + '<br><span style="color:var(--muted);">' + m.ecmobile + '</span></td>' +
+      '<td style="padding:8px 10px;border-bottom:1px solid var(--border);font-weight:600;color:var(--green-d);">₹' + m.advance.toLocaleString() + '</td>' +
+      '<td style="padding:8px 10px;border-bottom:1px solid var(--border);font-size:12px;color:var(--muted);">' + m.paydate + '</td>' +
+      '<td style="padding:8px 10px;border-bottom:1px solid var(--border);"><button onclick="removeMember(' + i + ')" style="background:var(--maroon-lt);color:var(--maroon);border:none;border-radius:5px;padding:3px 9px;cursor:pointer;font-size:12px;">✕</button></td>' +
+    '</tr>';
+  }).join('');
+}
+
+function removeMember(i) {
+  members.splice(i, 1);
+  members.forEach(function(m, idx) { m.sno = idx + 1; });
+  renderTable();
+  updateStats();
+  document.getElementById('reg-serial').value = members.length + 1;
+}
+
+function updateStats() {
+  var male = members.filter(function(m) { return m.gender === 'Male'; }).length;
+  var female = members.filter(function(m) { return m.gender === 'Female'; }).length;
+  var sl = members.filter(function(m) { return m.cls.includes('Sleeper'); }).length;
+  var ac = members.filter(function(m) { return m.cls.includes('AC'); }).length;
+  var totalAdv = members.reduce(function(s, m) { return s + m.advance; }, 0);
+  document.getElementById('stat-total').textContent = members.length;
+  document.getElementById('stat-male').textContent = male;
+  document.getElementById('stat-female').textContent = female;
+  document.getElementById('stat-sl').textContent = sl;
+  document.getElementById('stat-ac').textContent = ac;
+  document.getElementById('stat-advance').textContent = '₹' + totalAdv.toLocaleString();
+}
+
+function clearForm() {
+  ['reg-name','reg-age','reg-address','reg-aadhaar','reg-mobile','reg-medical','reg-ecname','reg-ecmobile','reg-advance','reg-paydate'].forEach(function(id) {
+    document.getElementById(id).value = '';
+  });
+  document.getElementById('reg-gender').value = '';
+  document.getElementById('reg-class').value = '';
+  document.getElementById('reg-berth').value = '';
+  document.getElementById('reg-food').value = 'Vegetarian';
+  document.getElementById('reg-serial').value = members.length + 1;
+  document.getElementById('reg-error').style.display = 'none';
+}
+
+function printTable() {
+  if (members.length === 0) { alert('No members to print.'); return; }
+  var rows = members.map(function(m) {
+    return '<tr><td>' + m.sno + '</td><td>' + m.name + '</td><td>' + m.age + '</td><td>' + m.gender + '</td><td>' + m.aadhaar + '</td><td>' + m.mobile + '</td><td>' + m.address + '</td><td>' + m.cls + '</td><td>' + m.berth + '</td><td>' + m.medical + '</td><td>' + m.ecname + ' ' + m.ecmobile + '</td><td>₹' + m.advance + '</td><td>' + m.paydate + '</td></tr>';
+  }).join('');
+  var win = window.open('', '_blank');
+  win.document.write('<html><head><title>Shirdi Yatra - Member List</title><style>body{font-family:sans-serif;font-size:11px;padding:16px;}table{border-collapse:collapse;width:100%;}th,td{border:1px solid #ccc;padding:5px 7px;text-align:left;}th{background:#7B1C3C;color:white;}tr:nth-child(even){background:#f9f9f9;}h2{color:#7B1C3C;}</style></head><body><h2>Shirdi Sai Baba Yatra 2026 — Member Registration List</h2><p>Departure: Aug 14, 2026 | Kanhangad (KZE) → Manmad → Shirdi | Total Members: ' + members.length + '</p><table><thead><tr><th>#</th><th>Name</th><th>Age</th><th>Gender</th><th>Aadhaar</th><th>Mobile</th><th>Address</th><th>Class</th><th>Berth</th><th>Medical</th><th>Emergency</th><th>Advance</th><th>Paid On</th></tr></thead><tbody>' + rows + '</tbody></table></body></html>');
+  win.print();
+}
+
+function exportCSV() {
+  if (members.length === 0) { alert('No members to export.'); return; }
+  var header = ['#','Name','Age','Gender','Aadhaar','Mobile','Address','Class','Berth','Food','Medical','EC Name','EC Mobile','Advance (Rs)','Paid On'];
+  var rows = members.map(function(m) {
+    return [m.sno, '"'+m.name+'"', m.age, m.gender, m.aadhaar, m.mobile, '"'+m.address+'"', m.cls, m.berth, m.food, m.medical, '"'+m.ecname+'"', m.ecmobile, m.advance, m.paydate].join(',');
+  });
+  var csv = [header.join(',')].concat(rows).join('\n');
+  var blob = new Blob([csv], {type:'text/csv'});
+  var a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'shirdi_yatra_members.csv';
+  a.click();
+}
+
+document.getElementById('reg-serial').value = 1;
+document.getElementById('reg-aadhaar').addEventListener('input', function() {
+  var v = this.value.replace(/\D/g,'');
+  this.value = v.replace(/(\d{4})(?=\d)/g,'$1 ').trim();
+});
+</script>
+</body>
+</html>
 
